@@ -1,4 +1,4 @@
-☰ Sales > Sales Orders > Click on button [Create] >
+☰ Sales > Sales Orders > Click on button [`Create`] >
 Select the one of 'On Consignment' or 'For Evaluation' order type.
 
 After picking confirmation, all products will be transferred in specific location and
@@ -6,7 +6,7 @@ assigned to partner.
 
 In order to see inventory:
 
-☰ Inventory > Reporting > Inventory Report > Click on button [Retrieve the inventory quantities]
+☰ Inventory > Reporting > Inventory Report > Click on button [`Retrieve the inventory quantities`]
 
 In the list view, the product transferred 'on consignment' or 'for evaluation'
 are displayed with negative sign in internal location line.
